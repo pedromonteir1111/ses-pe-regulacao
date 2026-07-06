@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+/* Na v4, as cores customizadas e variáveis são definidas assim: */
+@theme {
+  --color-susBlue: #1E3A8A;
+  --color-susLightBlue: #2563EB;
+  --color-iaLow: #10B981;
+  --color-iaMedium: #F59E0B;
+  --color-iaHigh: #EF4444;
+}
+
+body {
+  background-color: #f8fafc;
+  font-family: sans-serif;
+}
